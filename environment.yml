@@ -1,0 +1,5 @@
+name: weatheragent
+dependencies:
+  - python=3.12
+  - streamlit
+  - requests
